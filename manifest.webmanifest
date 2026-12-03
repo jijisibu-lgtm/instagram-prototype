@@ -1,0 +1,19 @@
+{
+  "name": "Instagram Prototype",
+  "short_name": "Instagram",
+  "description": "A responsive Instagram-style social feed prototype built with plain HTML, CSS and JavaScript.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0b0f",
+  "theme_color": "#0a0b0f",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
